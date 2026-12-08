@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **提示：本仓库对应历史模型，已停止更新。** 最新 **Qwen4-35B-A3B** 在海光 K100AI（gfx928）上的原生 HIP 内核与 SGLang 推理优化方案，请直接前往 👉 **[DocPang/k100ai-sglang-qwen4-35b](https://github.com/DocPang/k100ai-sglang-qwen4-35b)**。
+
 # Qwen3.8-27B W8A8 on K100AI
 
 面向 **Hygon K100AI / gfx928** 的 Qwen3.8-27B W8A8 SGLang + DFlash2 专项优化方案。
